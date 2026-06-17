@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FinTech – Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="logo">Fin<span>Tech</span></div>
+      <nav class="nav">
+        <a href="#" class="nav-item active">
+          <span class="dot"></span> Início
+        </a>
+        <a href="#" class="nav-item">
+          <span class="dot"></span> Transações
+        </a>
+        <a href="#" class="nav-item">
+          <span class="dot"></span> Metas
+        </a>
+        <a href="#" class="nav-item">
+          <span class="dot"></span> Perfil
+        </a>
+      </nav>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main">
+
+      <!-- HEADER -->
+      <div class="header">
+        <div>
+          <h1>Olá, Heitor!</h1>
+          <p class="subtitle">Resumo de abril de 2026</p>
+        </div>
+        <div class="avatar">H</div>
+      </div>
+
+      <!-- CARDS -->
+      <div class="cards">
+
+        <div class="card">
+          <p class="card-label">Saldo total</p>
+          <p class="card-value">R$ 8.420,00</p>
+          <span class="badge badge-green">+12% este mês</span>
+        </div>
+
+        <div class="card">
+          <p class="card-label">Receitas do mês</p>
+          <p class="card-value green">R$ 5.200,00</p>
+          <span class="badge badge-green">+12% este mês</span>
+        </div>
+
+        <div class="card">
+          <p class="card-label">Despesas do mês</p>
+          <p class="card-value red">R$ 3.180,00</p>
+          <span class="badge badge-red">61% da receita</span>
+        </div>
+
+      </div>
+
+      <!-- GRAFICO -->
+      <div class="chart-card">
+        <p class="chart-title">Fluxo mensal – últimos 4 meses</p>
+
+        <div class="chart">
+          <div class="chart-col">
+            <div class="bars">
+              <div class="bar receita" style="height:90px"></div>
+              <div class="bar despesa" style="height:55px"></div>
+            </div>
+            <span class="month">JAN</span>
+          </div>
+          <div class="chart-col">
+            <div class="bars">
+              <div class="bar receita" style="height:60px"></div>
+              <div class="bar despesa" style="height:75px"></div>
+            </div>
+            <span class="month">FEV</span>
+          </div>
+          <div class="chart-col">
+            <div class="bars">
+              <div class="bar receita" style="height:100px"></div>
+              <div class="bar despesa" style="height:45px"></div>
+            </div>
+            <span class="month">MAR</span>
+          </div>
+          <div class="chart-col">
+            <div class="bars">
+              <div class="bar receita" style="height:50px"></div>
+              <div class="bar despesa" style="height:65px"></div>
+            </div>
+            <span class="month">ABR</span>
+          </div>
+        </div>
+
+        <div class="legend">
+          <span class="legend-item"><i class="leg-dot receita"></i> Receitas</span>
+          <span class="legend-item"><i class="leg-dot despesa"></i> Despesas</span>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+</body>
+</html>
